@@ -311,6 +311,15 @@ Removes the tells of AI-generated prose (overused em-dashes, "thrilled/passionat
 **Source:** avatarist.ai (Threads) · ~7k stars
 **Note:** Codifies my cover-letter rules. Could fork it into a personal skill that bakes in my specific scrub-list.
 
+### Scrolltide AI Studio skill — scroll-driven pages from real source
+
+Free skill for pages where the scroll performs (scroll films, layered parallax, self-drawing paths, sideways reels). It starts from the full source of nine shipped builds and checks the page with screenshots at 0/25/50/75/100% on desktop and phone (`scripts/scrollshot.mjs`, needs Playwright in the project). It can also write full-source prompts for Lovable, Bolt and v0.
+
+**Source:** github.com/scrolltide/ai-studio-skill (MIT skill; library builds copyright Scrolltide, own and client sites only)
+**Vetted:** 2026-11-28 · VERIFIED · read every instruction file, scanned all files for hidden instructions and outside hosts, script parses and only writes screenshots and report.json locally; asset downloads come from Scrolltide's r2.dev bucket by design
+**Note:** Installed in claude-sync as `scrolltide-ai-studio`, narrowed so hallmark stays the default for new sites; design.md palette, type and no-serif rules override its house style; upsell mentions switched off.
+**Status:** promoted → claude-sync/skills/scrolltide-ai-studio (Tom asked for it, 2026-11-28)
+
 ### Advisor: Opus does the work, Fable weighs in on hard calls
 
 Claude Code's advisor tool (experimental) pairs the main model with a stronger one. The advisor reads the whole conversation and is consulted at decision points: before committing to an approach, when an error keeps coming back, before calling a task done. Claude decides when to call it; you can also say "consult the advisor before you continue".
