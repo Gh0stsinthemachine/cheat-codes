@@ -34,6 +34,20 @@ A tiny TypeScript library that measures and lays out text far faster than the DO
 **Source:** @marc.kaz on Threads
 **Note:** Watch for canvas-based UI work (e.g. arrangementLab). Foundational concept even if not used directly.
 
+### Design inspiration and asset sites
+
+Five sites to browse for looks, backgrounds and motion. All loaded and checked 2026-11-28.
+
+- [grainient.supply](https://grainient.supply): 1000+ gradients, animated gradients and grainy textures. Subscription for unlimited downloads.
+- [aligncanvas.com](https://aligncanvas.com): turns an image into 3D motion (126 templates, from 3D carousels to liquid glass). Export MP4, GIF or PNG, free in the browser. Good for product-shot clips of app screens.
+- [bookofshapes.com](https://bookofshapes.com): generative SVG patterns you tune live, then download as SVG or paste into Figma. Free, commercial use included.
+- [featured.club](https://featured.club): hand-picked gallery of website designs, tools, and Framer and Webflow templates. Inspiration only.
+- [horizonx.so](https://horizonx.so): animated shader backgrounds, textures, mockups, Figma UI kits and React components made for Claude Code, Cursor and Lovable. Check the licence and price before using anything in a build.
+
+**Source:** @basit.designs on Threads (screenshot from Tom)
+**Vetted:** 2026-11-28 · VERIFIED · each site loaded and its own description read; nothing downloaded or bought
+**Note:** These are browsing sources, not rules. Anything taken into a build still goes through design.md (palette fresh per project, no purple/blue glow, one shader surface per screen). Paid packs need Tom's yes against lean burn. Candidate for the design.md §5 resource list if he finds himself using one.
+
 ---
 
 ## Infra / deploy
