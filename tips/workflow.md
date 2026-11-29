@@ -132,3 +132,11 @@ What the thread leaves out from the book: bonuses stacked on the core offer, sca
 **Vetted:** 2026-10-09 · VERIFIED · steps 1-4 match the book's Value Equation term for term; 5 and 6 match its niche and guarantee chapters; 30-day test and "value before pitch" are not from *Offers* (labeled above). The thread is aimed at creators selling templates; the equation itself is general.
 **Note:** Fits Tom's B2B work too. exitPlan carrier pitch: dream outcome = fewer/smaller hurricane claims, likelihood = the FL scan-volume data, time = 90-day pilot, effort = carrier does nothing (policyholders scan themselves). Use the 4 terms as a checklist on any landing page or pitch before shipping it.
 **Status:** promoted → claude-sync/skills/app-marketing/SKILL.md (2.10 Sexy offer)
+
+### Explore-then-exploit video loop, with tracked links (indie app marketing)
+
+Track every link per channel first, then post at high volume across short-video platforms, find the formats that sell, and cut volume down to only the winning format. Paid ads as a capped test ($500 on Meta) or the slow organic path (Reddit, SEO, social).
+
+**Source:** @asafmazuz on Threads (thread 5-7/7), one founder's consumer-app results
+**Vetted:** 2026-11-28 · PLAUSIBLE · single anecdote, no base numbers ("sales +100%" from an unknown base), survivorship. The loop itself (attribute, explore wide, exploit the winner) is standard growth practice and sound. The ad advice is not general: it only pays when net per sale and conversion rate support the click price.
+**Note:** Transferable parts for Tom: (1) attribution before volume: arrangementLab already tags UTMs but the E8 Friday scorecard that counts them is unbuilt, and bio/video-description links need redirect links because UTMs get dropped; (2) explore-then-cut, sized to his hours (10-15 videos/week for 4 weeks, not 60); (3) Reddit is missing from arrangementLab's channel list. Skip: Meta ads for arrangementLab ($0.14 break-even per click at $29 and 1-in-200), DriveMosaic ($4.99), and any B2B product (exitPlan carriers, Bindery agencies are sold by direct outreach).
