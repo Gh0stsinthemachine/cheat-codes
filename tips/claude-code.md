@@ -329,3 +329,13 @@ Claude Code's advisor tool (experimental) pairs the main model with a stronger o
 **Source:** code.claude.com/docs/en/advisor.md · support.claude.com/en/articles/15424964 (lead: Charlie Hills infographic "The Last Day of Fable 5.2")
 **Vetted:** 2026-11-16 · VERIFIED · read against the official docs; `/advisor` itself not yet run on this Mac
 **Note:** On the Max plan Fable is included, up to 50% of each week's allowance; past that it bills to usage credits (extra money). Fable is 2x Opus per token ($8/$40 vs $4/$20 per million). Advisor calls count toward plan limits and are not cached, so each call re-reads the whole conversation. The paired working method is the `fable-playbook` skill in claude-sync; Opus loads it reliably when named; on its own only about half the time, so a UserPromptSubmit hook (`claude-sync/scripts/playbook-reminder.py`) adds a one-line reminder: 3 of 3 hard tasks loaded it, 2 of 2 quick ones skipped it (tested 2026-11-16).
+
+### Matt Pocock's skills: improve-codebase-architecture
+
+A real plugin in Anthropic's official marketplace (about 40 skills, pinned to a fixed commit). `/improve-codebase-architecture` reads recent git history to find the files that keep changing, has a sub-agent walk them, writes an HTML report to the temp folder with a before/after diagram per refactor candidate (Strong / Worth exploring / Speculative), asks which one to explore, then grills you on it with the `grilling` skill. Only you can start it; Claude will not auto-run it.
+
+`claude plugin install mattpocock-skills@claude-plugins-official` (Terminal) · then type `/improve-codebase-architecture` in chat
+
+**Source:** @lennox_saint thread (lead) · github.com/mattpocock/skills, skills/engineering/improve-codebase-architecture/SKILL.md
+**Vetted:** 2026-11-30 · VERIFIED · listed in the local claude-plugins-official marketplace.json; skill files read from the repo; not installed or run
+**Note:** Hype stripped: the report is a local HTML file, not a claude.ai artifact, and there is no one-click approve; "run it every few days" is attributed to Matt, unsourced. **Hazard:** `/setup-matt-pocock-skills` offers to `git mv` a repo's `CONTEXT.md` to `GLOSSARY.md` (it treats CONTEXT.md as a legacy glossary) and adds an "Agent skills" section to CLAUDE.md. In Tom's repos CONTEXT.md is the project status file: decline that rename, or skip setup (the architecture skill works without it; it just reads GLOSSARY.md and docs/adr/ if present). Best fit: a repo with long agent-built history that now resists change (job_bot, exitplan), run when a change starts hurting, not on a calendar.
