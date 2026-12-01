@@ -339,3 +339,14 @@ A real plugin in Anthropic's official marketplace (about 40 skills, pinned to a 
 **Source:** @lennox_saint thread (lead) · github.com/mattpocock/skills, skills/engineering/improve-codebase-architecture/SKILL.md
 **Vetted:** 2026-11-30 · VERIFIED · listed in the local claude-plugins-official marketplace.json; skill files read from the repo; installed 2026-11-30 and run by hand on job_bot (a plugin installed mid-session only loads in a new session); produced 5 useful, evidence-backed candidates
 **Note:** Hype stripped: the report is a local HTML file, not a claude.ai artifact, and there is no one-click approve; "run it every few days" is attributed to Matt, unsourced. **Hazard:** `/setup-matt-pocock-skills` offers to `git mv` a repo's `CONTEXT.md` to `GLOSSARY.md` (it treats CONTEXT.md as a legacy glossary) and adds an "Agent skills" section to CLAUDE.md. In Tom's repos CONTEXT.md is the project status file: decline that rename, or skip setup (the architecture skill works without it; it just reads GLOSSARY.md and docs/adr/ if present). Best fit: a repo with long agent-built history that now resists change (job_bot, exitplan), run when a change starts hurting, not on a calendar.
+
+### /brag-slim: one-pass launch reel skill
+
+Agent skill that turns a project folder or a live URL into a 15 to 25 s launch video with soundtrack, poster frame and share copy, reusing the product's real CSS and components. The full `/brag` uses Hyperframes, but on Opus 5.5, Sonnet 5.5 and Fable 5.2 it hands off to `brag-slim` itself.
+
+`npx skills add https://github.com/latent-spaces/brag --skill brag-slim`
+
+**Source:** https://github.com/latent-spaces/brag (MIT, about 23K stars)
+**Vetted:** 2026-11-30 · VERIFIED · read both SKILL.md files and the repo tree at commit 0637943; brag-slim is one instruction file, no scripts or assets
+**Note:** Installed as a quick-reel option inside `demo-video`, which overrides output path, music choice and posting.
+**Status:** promoted → claude-sync/skills/brag-slim (Tom asked for the install)
