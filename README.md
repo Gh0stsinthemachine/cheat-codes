@@ -26,6 +26,7 @@ This repo is plain markdown by design. No build step, no deploy, nothing to brea
 | [Workflow & Security](./tips/workflow.md) | Spec-driven workflows, API security prompts, general patterns. |
 | [Python](./tips/python.md) | Notes on getting useful with Python. |
 | [Local LLM Server](./tips/local-llm-server.md) | The M2 Ollama runbook: server, offload bridge, fallback, mobile. |
+| [Saved Repos](./tips/saved-repos.md) | Open-source repos worth coming back to, saved but not installed. |
 | [Graveyard](./tips/graveyard.md) | Killed claims — debunked viral tips, kept so they're never re-answered as true. |
 
 ---
